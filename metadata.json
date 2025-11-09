@@ -1,0 +1,5 @@
+{
+  "name": "Checkout",
+  "description": "A modern, multi-step checkout page for an online store demonstrating the process of selecting products, entering shipping details, and preparing for payment integration with Getnet.",
+  "requestFramePermissions": []
+}
